@@ -1,19 +1,11 @@
-# Vision_DOL — órdenes por sesión. Cambia el ID para cada orden nueva (la fecha va bien).
-# DIR = COMPRA o VENTA · INV opcional · ACTIVA = SI / NO · HORA=AHORA (opcional) para entrar en cuanto lo lea
-# Si el bot lee la orden hasta 30 min después de la hora de la sesión, entra igual; más tarde, espera a la próxima.
-# Si el ID es una fecha (AAAA-MM-DD) y no es la de hoy, la orden no se ejecuta (protección contra órdenes viejas).
-# Solo la sesión NOCHE está medida (test a ciegas de 55 días). LONDRES y NY: probar en SIM.
-
 [NOCHE]
-# entra a las 18:00 NY (mitad a mercado, mitad en la banda VWAP −2 hasta las 11:00)
 ID=2026-12-09
 DIR=COMPRA
 DOL=25450
 INV=25100
-ACTIVA=SI
+ACTIVA=NO
 
 [LONDRES]
-# entra a las 02:00 NY
 ID=
 DIR=
 DOL=
@@ -21,7 +13,6 @@ INV=
 ACTIVA=NO
 
 [NY]
-# entra a las 09:30 NY
 ID=
 DIR=
 DOL=
