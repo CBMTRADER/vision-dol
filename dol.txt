@@ -1,20 +1,11 @@
-[NOCHE]
-ID=2026-12-09
-DIR=COMPRA
-DOL=27345
-INV=26446
-ACTIVA=SI
 
-[LONDRES]
-ID=
-DIR=
-DOL=
-INV=
-ACTIVA=NO
-
-[NY]
-ID=2026-12-10
-DIR=COMPRA
-DOL=27100
-INV=26200
-ACTIVA=SI
+Dol · TXT
+# Pon el DOL detrás del = de la sesión. Vacío = no opera.
+# NOCHE 00:00 España · LONDRES 08:00 · NY 15:30
+ 
+NOCHE=23350
+ 
+LONDRES=
+ 
+NY=
+ 
