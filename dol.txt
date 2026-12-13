@@ -3,9 +3,9 @@ Dol · TXT
 # Pon el DOL detrás del = de la sesión. Vacío = no opera.
 # NOCHE 00:00 España · LONDRES 08:00 · NY 15:30
  
-NOCHE=23350
+NOCHE=26881
  
 LONDRES=
  
-NY=26450
+NY=
  
