@@ -7,5 +7,5 @@ NOCHE=26881
  
 LONDRES=
  
-NY=
+NY=26560
  
