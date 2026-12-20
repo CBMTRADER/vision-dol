@@ -7,5 +7,9 @@ NOCHE=
  
 LONDRES=
  
-NY=27536
+NY=
  
+
+
+SESGO_DIA=+21
+SESGO_NY=-21
