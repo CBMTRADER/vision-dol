@@ -11,5 +11,5 @@ NY=
  
 
 
-SESGO_DIA=+
+SESGO_DIA=+22
 SESGO_NY=-21
